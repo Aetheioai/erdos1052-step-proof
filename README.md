@@ -4,6 +4,8 @@ A machine-checked Lean 4 proof of reduction step `H1` in the Erdős Problem #105
 
 Solved by Khalid using Gemini 4 Neon.
 
+- **Paper / Proof Note (PDF):** [paper/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3.H1.pdf](paper/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3.H1.pdf)
+
 ## Statement
 
 ```lean
