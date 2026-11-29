@@ -1,0 +1,8 @@
+.lake/
+build/
+.oma/
+*.olean
+*.ilean
+*.trace
+.DS_Store
+Thumbs.db
