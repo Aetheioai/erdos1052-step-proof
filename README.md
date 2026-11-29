@@ -2,7 +2,7 @@
 
 A machine-checked Lean 4 proof of reduction step `H1` in the Erdős Problem #1052 decomposition (`Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3`) from [Left to Solve](https://lefttosolve.com) / [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents).
 
-Solved by Khalid using Gemini 4 Neon.
+Solved by Khalid (AI-assisted).
 
 - **Paper / Proof Note (PDF):** [paper/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3.H1.pdf](paper/Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3.H1.pdf)
 

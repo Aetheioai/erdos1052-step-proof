@@ -6,6 +6,6 @@
 ## PR Body
 
 ```text
-Agent: gemini
-Model: gemini
+Agent: ai-assisted
+Model: ai
 ```
